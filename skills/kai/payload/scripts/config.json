@@ -1,0 +1,39 @@
+{
+  "default_reference_doc": null,
+  "lawyer_document_types": [
+    "代理词", "代理意见", "工作报告", "服务方案", "法律分析意见", "法律意见书",
+    "律师函", "工作汇报", "案情分析报告", "策略分析报告", "诉讼方案", "备忘录",
+    "尽职调查报告", "合规审查意见", "风险提示书", "法律建议书",
+    "法律分析报告", "分析报告", "法律分析", "分析意见", "工作汇报"
+  ],
+  "heading_detection": {
+    "max_length_level2": 35,
+    "max_length_level3": 35,
+    "max_length_level4": 50,
+    "exclude_if_endswith_period": true,
+    "clause_markers": ["（一）", "（二）", "（三）", "（四）", "（五）", "（六）", "（七）", "（八）", "（九）", "（十）"]
+  },
+  "signature_detection": {
+    "exclude_clause_markers": true,
+    "preserve_bold": true,
+    "lookback_paragraphs": 10,
+    "max_text_length": 50
+  },
+  "alignment": {
+    "chinese_clause_left": true,
+    "signature_right": true,
+    "body_justify": true
+  },
+  "spacing": {
+    "jianyu_before": 18,
+    "signature_before": 18,
+    "heading2_before": 18,
+    "body_line_spacing": 1.5,
+    "body_first_line_indent_pt": 28,
+    "list_left_indent_pt": 28
+  },
+  "debug": {
+    "show_processor_chain": true,
+    "show_summary": true
+  }
+}
